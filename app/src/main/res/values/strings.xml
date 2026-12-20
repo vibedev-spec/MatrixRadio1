@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">MatrixRadio</string>
+    <string name="notification_channel_name">MatrixRadio Playback</string>
+    <string name="notification_channel_desc">Live radio streaming controls and track details</string>
+    <string name="cd_app_logo">MatrixRadio broadcast emblem</string>
+    <string name="cd_play">Play radio stream</string>
+    <string name="cd_pause">Pause radio stream</string>
+    <string name="cd_stop">Stop radio stream</string>
+    <string name="cd_next">Next station</string>
+    <string name="cd_previous">Previous station</string>
+    <string name="cd_save_track">Save current track to text file</string>
+    <string name="cd_favorite">Toggle favorite station</string>
+    <string name="cd_mute">Toggle mute audio</string>
+    <string name="cd_search">Search stations</string>
+    <string name="cd_clear">Clear input</string>
+    <string name="cd_share">Share track log</string>
+    <string name="cd_export">Export tracks text file</string>
+    <string name="cd_delete">Delete saved track</string>
+    <string name="cd_copy">Copy track details</string>
+    <string name="cd_sleep_timer">Sleep timer</string>
+    <string name="cd_refresh">Refresh live directory</string>
+    <string name="cd_deck_art">Matrix oscilloscope deck artwork</string>
+    <string name="cd_hero_banner">MatrixRadio broadcast console banner</string>
+</resources>

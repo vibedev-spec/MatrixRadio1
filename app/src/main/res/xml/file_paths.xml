@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path
+        name="track_logs"
+        path="track_logs/" />
+    <external-files-path
+        name="external_track_logs"
+        path="MatrixRadio/" />
+    <cache-path
+        name="shared_logs"
+        path="shared_logs/" />
+</paths>

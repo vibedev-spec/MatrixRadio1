@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="matrix_void">#FF030804</color>
+    <color name="matrix_green">#FF00FF41</color>
+    <color name="matrix_dark_green">#FF008F11</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "MatrixRadio",
+  "description": "Online radio streaming app with Matrix digital rain wallpaper, background playback controls, diverse music genres, and live track logging to a device text file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
